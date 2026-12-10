@@ -1,0 +1,1 @@
+alert tcp any any -> any 23 (msg:"Telnet Connection Attempt"; sid:1000005; rev:1;)

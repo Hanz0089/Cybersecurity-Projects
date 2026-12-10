@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+*.pcap
+*.pcapng
+!/ics_discovery/examples/modbus-demo.pcap
+/ics_discovery/reports/
